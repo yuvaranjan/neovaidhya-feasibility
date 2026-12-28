@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NeoVaidhya — Feasibility &amp; Research Portal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d9488'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="hero">
+      <span class="eyebrow">Feasibility Study &amp; Reference Hub</span>
+      <h1>NeoVaidhya &mdash; Feasibility &amp; Research Portal</h1>
+      <p class="subtitle">
+        Explore the standalone pre-hackathon differential diagnosis kernel live in your browser,
+        or browse the curated Top-15 peer-reviewed &amp; arXiv foundation papers.
+      </p>
+    </header>
+
+    <section class="cards-grid" aria-label="Primary destinations">
+      <!-- Card 1: Live DDx & EIG Feasibility Demo -->
+      <article class="route-card card-demo">
+        <div class="card-top">
+          <div class="icon-box icon-teal" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </div>
+          <span class="pill pill-teal">Live Browser Sandbox &middot; Zero Backend</span>
+        </div>
+
+        <h2>Interactive DDx &amp; EIG Feasibility Demo</h2>
+        <p class="card-desc">
+          Test symptom combinations live on the standalone deterministic Bayesian Noisy-OR,
+          Expected Information Gain, and WHO IMNCI/ICMR red-flag kernel (63 diseases &times; 103 symptoms, &lt;1 ms CPU, zero LLM).
+        </p>
+
+        <div class="chip-row">
+          <span class="chip">100% Client-Side</span>
+          <span class="chip">Zero External APIs</span>
+          <span class="chip">Pre-Hackathon PoC</span>
+        </div>
+
+        <div class="card-actions">
+          <a
+            class="btn btn-teal"
+            href="https://yuvaranjan.github.io/ddx-feasibility-sandbox/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open Live Demo
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 2: Reference Research Papers -->
+      <article class="route-card card-papers">
+        <div class="card-top">
+          <div class="icon-box icon-blue" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+              <path d="M8 7h8"/>
+              <path d="M8 11h6"/>
+            </svg>
+          </div>
+          <span class="pill pill-blue">15 Full-Text PDFs &middot; Curated Index</span>
+        </div>
+
+        <h2>Reference Research Papers</h2>
+        <p class="card-desc">
+          Browse the GitHub archive of the Top 15 foundational arXiv papers (screened from 50 papers
+          across 6 clinical &amp; edge-AI pillars) alongside the curated synthesis index PDF.
+        </p>
+
+        <div class="chip-row">
+          <span class="chip">Clinical Dialogue &amp; DDx</span>
+          <span class="chip">Multi-Agent &amp; Edge LLMs</span>
+          <span class="chip">Offline &amp; MQTT</span>
+        </div>
+
+        <div class="card-actions">
+          <a
+            class="btn btn-blue"
+            href="https://github.com/yuvaranjan/neovaidhya-feasibility/tree/main/research_papers"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open GitHub Papers Folder
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a
+            class="btn btn-outline"
+            href="./research_papers/00_NeoVaidhya_Top15_Research_Index.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Top-15 Index PDF
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Collapsed-by-default Quick Paper List -->
+    <details class="papers-drawer">
+      <summary>
+        <span>Preview All 15 Curated Reference Papers</span>
+        <span class="summary-meta">15 PDFs + arXiv links</span>
+      </summary>
+      <div class="table-wrap">
+        <table class="papers-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Paper Title &amp; First Author</th>
+              <th>Year</th>
+              <th>Pillar</th>
+              <th class="col-links">Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="mono">01</td>
+              <td><strong>Towards Conversational Diagnostic AI</strong><br><span class="author">Tao Tu et al.</span></td>
+              <td class="mono">2024</td>
+              <td>Clinical Dialogue &amp; DDx</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/01_towards_conversational_diagnostic_ai_2401.05654.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2401.05654" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">02</td>
+              <td><strong>DDXPlus: A New Dataset For Automatic Medical Diagnosis</strong><br><span class="author">Arsene Fansi Tchango et al.</span></td>
+              <td class="mono">2022</td>
+              <td>Clinical Dialogue &amp; DDx</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/02_ddxplus_a_new_dataset_for_automatic_me_2205.09148.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2205.09148" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">03</td>
+              <td><strong>MediQ: Question-Asking LLMs and a Benchmark for Reliable Interactive Clinical Reasoning</strong><br><span class="author">Shuyue Stella Li et al.</span></td>
+              <td class="mono">2024</td>
+              <td>Clinical Dialogue &amp; DDx</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/03_mediq_question_asking_llms_and_a_bench_2406.00922.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2406.00922" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">04</td>
+              <td><strong>MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making</strong><br><span class="author">Yubin Kim et al.</span></td>
+              <td class="mono">2024</td>
+              <td>Multi-Agent Medical Systems</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/04_mdagents_an_adaptive_collaboration_of_2404.15155.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2404.15155" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">05</td>
+              <td><strong>Aletheia: An Offline-First Clinical Decision Support System for Differential Diagnosis in Low-Resource Healthcare Settings</strong><br><span class="author">Joseph Walusimbi et al.</span></td>
+              <td class="mono">2026</td>
+              <td>Multilingual &amp; Voice Healthcare AI</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/05_aletheia_an_offline_first_clinical_dec_2607.24814.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2607.24814" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">06</td>
+              <td><strong>Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation</strong><br><span class="author">Junde Wu et al.</span></td>
+              <td class="mono">2024</td>
+              <td>Clinical Knowledge Graphs &amp; RAG</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/06_medical_graph_rag_towards_safe_medical_2408.04187.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2408.04187" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">07</td>
+              <td><strong>System X: A Mobile Voice-Based AI System for EMR Generation and Clinical Decision Support in Low-Resource Maternal Healthcare</strong><br><span class="author">Maryam Mustafa et al.</span></td>
+              <td class="mono">2025</td>
+              <td>Multilingual &amp; Voice Healthcare AI</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/07_system_x_a_mobile_voice_based_ai_syste_2512.12240.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2512.12240" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">08</td>
+              <td><strong>AgentClinic: a multimodal agent benchmark to evaluate AI in simulated clinical environments</strong><br><span class="author">Samuel Schmidgall et al.</span></td>
+              <td class="mono">2024</td>
+              <td>Multi-Agent Medical Systems</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/08_agentclinic_a_multimodal_agent_benchma_2405.07960.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2405.07960" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">09</td>
+              <td><strong>MedGemma Technical Report</strong><br><span class="author">Andrew Sellergren et al.</span></td>
+              <td class="mono">2025</td>
+              <td>Edge &amp; Small Medical LLMs</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/09_medgemma_technical_report_2507.05201.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2507.05201" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">10</td>
+              <td><strong>ClinicalBench: Stress-Testing Assertion-Aware Retrieval for Cross-Admission Clinical QA on MIMIC-IV</strong><br><span class="author">Alex Stinard</span></td>
+              <td class="mono">2026</td>
+              <td>Clinical Knowledge Graphs &amp; RAG</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/10_clinicalbench_stress_testing_assertion_2605.11143.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2605.11143" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">11</td>
+              <td><strong>HiMed: Incentivizing Hindi Reasoning in Medical LLMs</strong><br><span class="author">Dingfeng Jiang et al.</span></td>
+              <td class="mono">2026</td>
+              <td>Multilingual &amp; Voice Healthcare AI</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/11_himed_incentivizing_hindi_reasoning_in_2605.24635.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2605.24635" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">12</td>
+              <td><strong>MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning</strong><br><span class="author">Xiangru Tang et al.</span></td>
+              <td class="mono">2023</td>
+              <td>Multi-Agent Medical Systems</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/12_medagents_large_language_models_as_col_2311.10537.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2311.10537" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">13</td>
+              <td><strong>Domain-Adapted Small Language Models for Reliable Clinical Triage</strong><br><span class="author">Manar Aljohani et al.</span></td>
+              <td class="mono">2026</td>
+              <td>Edge &amp; Small Medical LLMs</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/13_domain_adapted_small_language_models_f_2604.26766.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2604.26766" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">14</td>
+              <td><strong>MQT-TZ: Secure MQTT Broker for Biomedical Signal Processing on the Edge</strong><br><span class="author">Carlos Segarra et al.</span></td>
+              <td class="mono">2020</td>
+              <td>Rural, Low-Bandwidth &amp; MQTT</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/14_mqt_tz_secure_mqtt_broker_for_biomedic_2007.01555.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2007.01555" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+            <tr>
+              <td class="mono">15</td>
+              <td><strong>A Secure and Trustworthy Network Architecture for Federated Learning Healthcare Applications</strong><br><span class="author">Antonio Boiano et al.</span></td>
+              <td class="mono">2024</td>
+              <td>Rural, Low-Bandwidth &amp; MQTT</td>
+              <td class="col-links"><a class="mini-link pdf" href="./research_papers/top15/15_a_secure_and_trustworthy_network_archi_2404.11698.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a class="mini-link arxiv" href="https://arxiv.org/abs/2404.11698" target="_blank" rel="noopener noreferrer">arXiv</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <footer class="footer">
+      Pre-hackathon feasibility &amp; literature portal &middot; Static zero-dependency site hosted on GitHub Pages.
+    </footer>
+  </main>
+</body>
+</html>
